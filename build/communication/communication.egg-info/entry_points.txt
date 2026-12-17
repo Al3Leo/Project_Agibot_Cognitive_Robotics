@@ -1,0 +1,3 @@
+[console_scripts]
+stt_vad = communication.stt_vad:main
+

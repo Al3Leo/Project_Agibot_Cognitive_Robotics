@@ -1,0 +1,17 @@
+[2.573s] Invoking command in '/home/studente/group01_ws/build/communication': PYTHONPATH=/home/studente/group01_ws/build/communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/studente/group01_ws/install/communication/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/studente/group01_ws/build/communication/build --no-deps symlink_data
+[3.318s] running develop
+[3.628s] running egg_info
+[3.628s] writing communication.egg-info/PKG-INFO
+[3.629s] writing dependency_links to communication.egg-info/dependency_links.txt
+[3.629s] writing entry points to communication.egg-info/entry_points.txt
+[3.630s] writing requirements to communication.egg-info/requires.txt
+[3.630s] writing top-level names to communication.egg-info/top_level.txt
+[3.635s] reading manifest file 'communication.egg-info/SOURCES.txt'
+[3.638s] writing manifest file 'communication.egg-info/SOURCES.txt'
+[3.641s] running build_ext
+[3.643s] Creating /home/studente/group01_ws/install/communication/lib/python3.10/site-packages/communication.egg-link (link to .)
+[3.645s] Installing stt_vad script to /home/studente/group01_ws/install/communication/lib/communication
+[3.646s] 
+[3.646s] Installed /home/studente/group01_ws/build/communication
+[3.647s] running symlink_data
+[3.745s] Invoked command in '/home/studente/group01_ws/build/communication' returned '0': PYTHONPATH=/home/studente/group01_ws/build/communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/studente/group01_ws/install/communication/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/studente/group01_ws/build/communication/build --no-deps symlink_data

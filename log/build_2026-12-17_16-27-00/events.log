@@ -1,0 +1,71 @@
+[0.000000] (-) TimerEvent: {}
+[0.000753] (communication) JobQueued: {'identifier': 'communication', 'dependencies': OrderedDict()}
+[0.001313] (communication) JobStarted: {'identifier': 'communication'}
+[0.099474] (-) TimerEvent: {}
+[0.200012] (-) TimerEvent: {}
+[0.300495] (-) TimerEvent: {}
+[0.401006] (-) TimerEvent: {}
+[0.501471] (-) TimerEvent: {}
+[0.601935] (-) TimerEvent: {}
+[0.702437] (-) TimerEvent: {}
+[0.802975] (-) TimerEvent: {}
+[0.903592] (-) TimerEvent: {}
+[1.004166] (-) TimerEvent: {}
+[1.104649] (-) TimerEvent: {}
+[1.205704] (-) TimerEvent: {}
+[1.306340] (-) TimerEvent: {}
+[1.406844] (-) TimerEvent: {}
+[1.507326] (-) TimerEvent: {}
+[1.608213] (-) TimerEvent: {}
+[1.708753] (-) TimerEvent: {}
+[1.809636] (-) TimerEvent: {}
+[1.910232] (-) TimerEvent: {}
+[2.010805] (-) TimerEvent: {}
+[2.111579] (-) TimerEvent: {}
+[2.212085] (-) TimerEvent: {}
+[2.312913] (-) TimerEvent: {}
+[2.413440] (-) TimerEvent: {}
+[2.513957] (-) TimerEvent: {}
+[2.614469] (-) TimerEvent: {}
+[2.715013] (-) TimerEvent: {}
+[2.815685] (-) TimerEvent: {}
+[2.916402] (-) TimerEvent: {}
+[2.941577] (communication) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/home/studente/group01_ws/build/communication/build', '--no-deps', 'symlink_data'], 'cwd': '/home/studente/group01_ws/build/communication', 'env': OrderedDict([('AGIBOT_HARDWARE_VERSION', 't2d5'), ('USER', 'studente'), ('SSH_CLIENT', '10.0.10.253 49692 2222'), ('AGIBOT_PROJECT_ID', 'lx2501_3'), ('GIT_ASKPASS', '/home/studente/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/extensions/git/dist/askpass.sh'), ('AGIBOT_SERIES', 'x2'), ('AGIBOT_MQTT_BROKER_IP', '10.0.1.40'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/studente/aimdk/install/ruckig/lib:/home/studente/aimdk/install/aimdk_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/usr/local/lib:/usr/local/cuda/lib64:/opt/ros/humble/lib:/host-libs/aarch64-linux-gnu'), ('BROWSER', '/home/studente/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/studente'), ('OLDPWD', '/home/studente/.vscode-server'), ('TERM_PROGRAM_VERSION', '1.151.0'), ('VSCODE_IPC_HOOK_CLI', '/tmp/vscode-ipc-b1ea33f9-6cbe-4375-9726-f4aa72bcd9c7.sock'), ('ROS_PYTHON_VERSION', '3'), ('VSCODE_GIT_ASKPASS_MAIN', '/home/studente/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/home/studente/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/node'), ('AGIBOT_SOC_INDEX', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('COLORTERM', 'truecolor'), ('COLCON_PREFIX_PATH', '/home/studente/aimdk/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'studente'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('AGIBOT_SN', 'X220026C1Z0330'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/studente/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/bin/remote-cli:/home/studente/.local/bin:/home/studente/.local/bin:/opt/ros/humble/bin:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/studente/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand:/home/studente/.vscode-server/cli/servers/Stable-b0a88f1ae0e77a6c2f8c67a67ff4f514ab307a97/server/bin/copilot-shim'), ('FASTRTPS_DEFAULT_PROFILES_FILE', '/etc/ros_dds_configuration.xml'), ('AGIBOT_SKU', 'X2 Ultra'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/tmp/vscode-git-c6ef26a0c8.sock'), ('TERM_PROGRAM', 'vscode'), ('AMENT_PREFIX_PATH', '/home/studente/aimdk/install/examples:/home/studente/aimdk/install/ruckig:/home/studente/aimdk/install/robotop:/home/studente/aimdk/install/py_examples:/home/studente/aimdk/install/aimdk_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('AGIBOT_SOFTWARE_VERSION', 'v1.1.4'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('PWD', '/home/studente/group01_ws/build/communication'), ('COPILOT_DEBUG_NONCE', '36b22305a4f61a1a9c051db816260ad9'), ('SSH_CONNECTION', '10.0.10.253 49692 10.0.10.201 2222'), ('PYTHONPATH', '/home/studente/group01_ws/build/communication/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/studente/group01_ws/install/communication/lib/python3.10/site-packages:/home/studente/aimdk/build/robotop:/home/studente/aimdk/install/robotop/lib/python3.10/site-packages:/home/studente/aimdk/build/py_examples:/home/studente/aimdk/install/py_examples/lib/python3.10/site-packages:/home/studente/aimdk/install/aimdk_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages'), ('TZ', 'Europe/Rome'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/studente/aimdk/install/examples:/home/studente/aimdk/install/ruckig:/home/studente/aimdk/install/aimdk_msgs:/opt/ros/humble')]), 'shell': False}
+[3.016506] (-) TimerEvent: {}
+[3.119162] (-) TimerEvent: {}
+[3.219685] (-) TimerEvent: {}
+[3.320209] (-) TimerEvent: {}
+[3.420943] (-) TimerEvent: {}
+[3.522101] (-) TimerEvent: {}
+[3.624189] (-) TimerEvent: {}
+[3.725287] (-) TimerEvent: {}
+[3.732983] (communication) StdoutLine: {'line': b'running develop\n'}
+[3.826539] (-) TimerEvent: {}
+[3.927412] (-) TimerEvent: {}
+[4.028081] (-) TimerEvent: {}
+[4.045445] (communication) StdoutLine: {'line': b'running egg_info\n'}
+[4.045826] (communication) StdoutLine: {'line': b'creating communication.egg-info\n'}
+[4.046362] (communication) StdoutLine: {'line': b'writing communication.egg-info/PKG-INFO\n'}
+[4.047395] (communication) StdoutLine: {'line': b'writing dependency_links to communication.egg-info/dependency_links.txt\n'}
+[4.047905] (communication) StdoutLine: {'line': b'writing entry points to communication.egg-info/entry_points.txt\n'}
+[4.048423] (communication) StdoutLine: {'line': b'writing requirements to communication.egg-info/requires.txt\n'}
+[4.049011] (communication) StdoutLine: {'line': b'writing top-level names to communication.egg-info/top_level.txt\n'}
+[4.049413] (communication) StdoutLine: {'line': b"writing manifest file 'communication.egg-info/SOURCES.txt'\n"}
+[4.052492] (communication) StdoutLine: {'line': b"reading manifest file 'communication.egg-info/SOURCES.txt'\n"}
+[4.053516] (communication) StdoutLine: {'line': b"writing manifest file 'communication.egg-info/SOURCES.txt'\n"}
+[4.057614] (communication) StdoutLine: {'line': b'running build_ext\n'}
+[4.058247] (communication) StdoutLine: {'line': b'Creating /home/studente/group01_ws/install/communication/lib/python3.10/site-packages/communication.egg-link (link to .)\n'}
+[4.059972] (communication) StdoutLine: {'line': b'Installing stt_vad script to /home/studente/group01_ws/install/communication/lib/communication\n'}
+[4.061174] (communication) StdoutLine: {'line': b'\n'}
+[4.061557] (communication) StdoutLine: {'line': b'Installed /home/studente/group01_ws/build/communication\n'}
+[4.061912] (communication) StdoutLine: {'line': b'running symlink_data\n'}
+[4.062244] (communication) StdoutLine: {'line': b'creating /home/studente/group01_ws/install/communication/share/ament_index\n'}
+[4.062482] (communication) StdoutLine: {'line': b'creating /home/studente/group01_ws/install/communication/share/ament_index/resource_index\n'}
+[4.062623] (communication) StdoutLine: {'line': b'creating /home/studente/group01_ws/install/communication/share/ament_index/resource_index/packages\n'}
+[4.062737] (communication) StdoutLine: {'line': b'symbolically linking /home/studente/group01_ws/build/communication/resource/communication -> /home/studente/group01_ws/install/communication/share/ament_index/resource_index/packages\n'}
+[4.062849] (communication) StdoutLine: {'line': b'symbolically linking /home/studente/group01_ws/build/communication/package.xml -> /home/studente/group01_ws/install/communication/share/communication\n'}
+[4.062958] (communication) StdoutLine: {'line': b'creating /home/studente/group01_ws/install/communication/share/communication/launch\n'}
+[4.128271] (-) TimerEvent: {}
+[4.161045] (communication) CommandEnded: {'returncode': 0}
+[4.197612] (communication) JobEnded: {'identifier': 'communication', 'rc': 0}
+[4.198875] (-) EventReactorShutdown: {}

@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+communication/__init__.py
+communication/stt_vad.py
+communication/vad.py
+communication.egg-info/PKG-INFO
+communication.egg-info/SOURCES.txt
+communication.egg-info/dependency_links.txt
+communication.egg-info/entry_points.txt
+communication.egg-info/requires.txt
+communication.egg-info/top_level.txt
+communication.egg-info/zip-safe
+resource/communication

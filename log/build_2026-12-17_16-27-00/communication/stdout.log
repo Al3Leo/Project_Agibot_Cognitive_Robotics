@@ -1,0 +1,23 @@
+running develop
+running egg_info
+creating communication.egg-info
+writing communication.egg-info/PKG-INFO
+writing dependency_links to communication.egg-info/dependency_links.txt
+writing entry points to communication.egg-info/entry_points.txt
+writing requirements to communication.egg-info/requires.txt
+writing top-level names to communication.egg-info/top_level.txt
+writing manifest file 'communication.egg-info/SOURCES.txt'
+reading manifest file 'communication.egg-info/SOURCES.txt'
+writing manifest file 'communication.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/studente/group01_ws/install/communication/lib/python3.10/site-packages/communication.egg-link (link to .)
+Installing stt_vad script to /home/studente/group01_ws/install/communication/lib/communication
+
+Installed /home/studente/group01_ws/build/communication
+running symlink_data
+creating /home/studente/group01_ws/install/communication/share/ament_index
+creating /home/studente/group01_ws/install/communication/share/ament_index/resource_index
+creating /home/studente/group01_ws/install/communication/share/ament_index/resource_index/packages
+symbolically linking /home/studente/group01_ws/build/communication/resource/communication -> /home/studente/group01_ws/install/communication/share/ament_index/resource_index/packages
+symbolically linking /home/studente/group01_ws/build/communication/package.xml -> /home/studente/group01_ws/install/communication/share/communication
+creating /home/studente/group01_ws/install/communication/share/communication/launch
